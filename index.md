@@ -1,10 +1,12 @@
 ---
 layout: default
-title: TabFlow 개인정보처리방침
+title: TabFlow 개인정보처리방침 / Privacy Policy
 permalink: /
 ---
 
 # TabFlow 개인정보처리방침
+
+[English version below](#tabflow-privacy-policy-english)
 
 최종 수정일: 2026년 12월 4일
 
@@ -27,3 +29,29 @@ TabFlow Chrome 확장 프로그램(이하 "확장 프로그램")은 PC에서 재
 
 ## 문의
 이 방침에 대한 문의는 Chrome 웹 스토어의 TabFlow 페이지에 적힌 개발자 연락처로 보내 주세요.
+
+---
+
+# TabFlow Privacy Policy (English)
+
+Last updated: December 4, 2026
+
+The TabFlow Chrome extension (the "Extension") tells the TabFlow app running on the same PC which YouTube video is playing, so that the TabFlow tablet can keep playing the same video.
+
+## Information the Extension handles
+- The ID of the video playing in a YouTube tab
+- Playback position (seconds), paused state, and playback speed
+- The connection code and port number you enter yourself
+
+## How the information is used
+- The video ID and playback state are sent only to the TabFlow app running on your own PC (address 127.0.0.1). The TabFlow app passes this to your TabFlow tablet on the same network to play the video.
+- The connection code and port number are stored only in the browser's extension storage (chrome.storage.local).
+- The Extension does not send this information to the developer's or any third party's servers. It is never sold and never used for advertising, analytics, or credit decisions.
+- The Extension does not read the content of other websites, your search history, sign-in details, or cookies.
+
+## Retention and deletion
+- The Extension does not store playback information. The TabFlow app keeps only the latest playback state in memory and discards it after a few seconds without updates.
+- Removing the Extension also deletes the stored connection code and port number.
+
+## Contact
+For questions about this policy, use the developer contact listed on TabFlow's Chrome Web Store page.
