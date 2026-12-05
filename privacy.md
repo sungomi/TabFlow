@@ -62,7 +62,7 @@ PC 프로그램은 사용자의 태블릿에 보여 주거나 사용자가 고�
 
 ## 6. 문의
 
-이 방침에 대한 문의는 GitHub 저장소 [sungomi/tabflow](https://github.com/sungomi/tabflow)의 Issues나, Chrome 웹 스토어의 TabFlow 페이지에 적힌 개발자 연락처로 보내 주세요.
+이 방침에 대한 문의는 GitHub 저장소 [sungomi/TabFlow](https://github.com/sungomi/TabFlow)의 Issues나, Chrome 웹 스토어의 TabFlow 페이지에 적힌 개발자 연락처로 보내 주세요.
 
 ---
 
@@ -122,4 +122,4 @@ Video information is sent only to the TabFlow PC program running on the same PC 
 
 ## 6. Contact
 
-For questions about this policy, open an issue on the GitHub repository [sungomi/tabflow](https://github.com/sungomi/tabflow), or use the developer contact listed on TabFlow's Chrome Web Store page.
+For questions about this policy, open an issue on the GitHub repository [sungomi/TabFlow](https://github.com/sungomi/TabFlow), or use the developer contact listed on TabFlow's Chrome Web Store page.

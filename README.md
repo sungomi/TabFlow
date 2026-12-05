@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sungomi/tabflow/releases/latest/download/TabFlow-Windows.zip"><b>⬇ Windows용 내려받기</b></a>
-  &nbsp;·&nbsp; <a href="https://sungomi.github.io/tabflow/">홈페이지</a>
-  &nbsp;·&nbsp; <a href="https://sungomi.github.io/tabflow/privacy/">개인정보처리방침</a>
+  <a href="https://github.com/sungomi/TabFlow/releases/latest/download/TabFlow-Windows.zip"><b>⬇ Windows용 내려받기</b></a>
+  &nbsp;·&nbsp; <a href="https://sungomi.github.io/TabFlow/">홈페이지</a>
+  &nbsp;·&nbsp; <a href="https://sungomi.github.io/TabFlow/privacy/">개인정보처리방침</a>
 </p>
 
 <p align="center"><img src="images/tablet-system.png" width="860" alt="태블릿: 시스템 페이지"></p>
@@ -60,9 +60,9 @@
 
 ## 설치
 
-1. [Releases](https://github.com/sungomi/tabflow/releases)에서 `TabFlow-Windows.zip`을 내려받아 쓰기 권한이 있는 폴더에 풉니다.
+1. [Releases](https://github.com/sungomi/TabFlow/releases)에서 `TabFlow-Windows.zip`을 내려받아 쓰기 권한이 있는 폴더에 풉니다.
 2. `TabFlow.exe`를 실행하면 트레이에 아이콘이 생깁니다. 키 편집기 → 톱니에서 연결 코드를 확인해 태블릿 앱에 입력합니다.
 3. "알 수 없는 게시자" 경고가 뜨면 **추가 정보 → 실행** (서명하지 않은 개인 배포 프로그램).
 
 이 저장소는 배포용이며 소스 코드는 들어 있지 않습니다.
-개인정보처리방침 (PC 프로그램 · Chrome 확장 · 태블릿 앱 공통): https://sungomi.github.io/tabflow/privacy/
+개인정보처리방침 (PC 프로그램 · Chrome 확장 · 태블릿 앱 공통): https://sungomi.github.io/TabFlow/privacy/

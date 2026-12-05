@@ -14,8 +14,8 @@ permalink: /
 </p>
 
 <p align="center">
-  <a href="https://github.com/sungomi/tabflow/releases/latest/download/TabFlow-Windows.zip"><b>⬇ Windows용 내려받기 (TabFlow-Windows.zip)</b></a>
-  &nbsp;·&nbsp; <a href="https://github.com/sungomi/tabflow/releases">모든 버전</a>
+  <a href="https://github.com/sungomi/TabFlow/releases/latest/download/TabFlow-Windows.zip"><b>⬇ Windows용 내려받기 (TabFlow-Windows.zip)</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/sungomi/TabFlow/releases">모든 버전</a>
   &nbsp;·&nbsp; <a href="./privacy/">개인정보처리방침</a>
 </p>
 
@@ -68,7 +68,7 @@ permalink: /
 
 | 무엇 | 어디서 |
 |---|---|
-| **Windows PC 프로그램** | [TabFlow-Windows.zip](https://github.com/sungomi/tabflow/releases/latest/download/TabFlow-Windows.zip) ([모든 버전](https://github.com/sungomi/tabflow/releases)) |
+| **Windows PC 프로그램** | [TabFlow-Windows.zip](https://github.com/sungomi/TabFlow/releases/latest/download/TabFlow-Windows.zip) ([모든 버전](https://github.com/sungomi/TabFlow/releases)) |
 | **Chrome 확장 프로그램** | Chrome 웹 스토어에서 "TabFlow" 검색. YouTube를 태블릿에서 이어 볼 때 필요 |
 
 ## PC 프로그램 설치
@@ -91,7 +91,7 @@ Use the Android tablet next to your PC as a **second screen and control panel**:
 one-tap shortcut and program buttons, and live progress of AI agents such as Claude Code, Codex, and Antigravity.
 Everything stays on your home network; no outside servers are involved.
 
-- **Windows PC program:** [TabFlow-Windows.zip](https://github.com/sungomi/tabflow/releases/latest/download/TabFlow-Windows.zip)
+- **Windows PC program:** [TabFlow-Windows.zip](https://github.com/sungomi/TabFlow/releases/latest/download/TabFlow-Windows.zip)
 - **Chrome extension:** search "TabFlow" on the Chrome Web Store (needed to continue YouTube on the tablet).
 - **Privacy policy:** [TabFlow Privacy Policy](./privacy/#tabflow-privacy-policy-english)
 
