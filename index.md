@@ -1,57 +1,43 @@
 ---
 layout: default
-title: TabFlow 개인정보처리방침 / Privacy Policy
+title: TabFlow
 permalink: /
 ---
 
-# TabFlow 개인정보처리방침
+# TabFlow
 
-[English version below](#tabflow-privacy-policy-english)
+PC 옆에 둔 안드로이드 태블릿을 **보조 화면 겸 컨트롤 패널**로 씁니다.
+태블릿에서 PC 상태를 보고, 음악·영상을 조작하고, 단축키·프로그램 버튼을 누르고,
+Claude Code · Codex · Antigravity 같은 AI 에이전트가 지금 무슨 일을 하는지 확인합니다.
+모든 통신은 집 네트워크 안에서만 오가며, 외부 서버를 거치지 않습니다.
 
-최종 수정일: 2026년 12월 4일
+## 내려받기
 
-TabFlow Chrome 확장 프로그램(이하 "확장 프로그램")은 PC에서 재생 중인 YouTube 영상을 같은 PC에서 실행 중인 TabFlow 앱으로 알려, TabFlow 태블릿에서 같은 영상을 이어서 볼 수 있게 합니다.
+- **Windows PC 프로그램:** [TabFlow-Windows.zip](https://github.com/sungomi/tabflow/releases/latest/download/TabFlow-Windows.zip) ([모든 버전](https://github.com/sungomi/tabflow/releases))
+- **Chrome 확장 프로그램:** Chrome 웹 스토어에서 "TabFlow"를 찾아 설치하세요. YouTube를 태블릿에서 이어 볼 때 필요합니다.
 
-## 처리하는 정보
-- YouTube 탭에서 재생 중인 영상의 ID
-- 재생 위치(초), 일시정지 여부, 재생 속도
-- 사용자가 직접 입력한 연결 코드와 포트 번호
+## PC 프로그램 설치
 
-## 정보를 쓰는 방법
-- 영상 ID와 재생 상태는 사용자의 PC 안에서 실행 중인 TabFlow 앱(주소 127.0.0.1)으로만 전송됩니다. TabFlow 앱은 이 정보를 같은 네트워크에 있는 사용자의 TabFlow 태블릿에 전달해 영상을 재생합니다.
-- 연결 코드와 포트 번호는 브라우저의 확장 프로그램 저장소(chrome.storage.local)에만 보관됩니다.
-- 확장 프로그램은 위 정보를 개발자나 제3자의 서버로 보내지 않습니다. 정보를 판매하지 않고, 광고, 분석, 신용 평가 목적으로 쓰지 않습니다.
-- 다른 웹사이트의 내용, 검색 기록, 로그인 정보, 쿠키는 읽지 않습니다.
+1. 내려받은 zip을 문서 폴더처럼 쓰기 권한이 있는 곳에 풉니다. (`Program Files`에는 풀지 마세요.)
+2. `TabFlow.exe`를 실행합니다. 작업 표시줄 오른쪽 트레이에 TabFlow 아이콘이 생깁니다.
+3. 트레이 아이콘에서 키 편집기를 열고, 톱니(설정)에서 연결 코드를 확인해 태블릿 앱에 입력합니다.
+4. Windows가 "알 수 없는 게시자" 경고를 띄우면 **추가 정보 → 실행**을 누르세요. 서명하지 않은 개인 배포 프로그램이라 뜨는 경고입니다.
 
-## 보관과 삭제
-- 확장 프로그램은 재생 정보를 저장하지 않습니다. TabFlow 앱은 마지막 재생 상태를 메모리에만 잠깐 들고 있다가, 몇 초간 새 정보가 없으면 버립니다.
-- 확장 프로그램을 삭제하면 저장된 연결 코드와 포트 번호도 함께 삭제됩니다.
+## 개인정보처리방침
 
-## 문의
-이 방침에 대한 문의는 Chrome 웹 스토어의 TabFlow 페이지에 적힌 개발자 연락처로 보내 주세요.
+[TabFlow 개인정보처리방침 / Privacy Policy](./privacy/) — PC 프로그램, Chrome 확장, 태블릿 앱에 함께 적용됩니다.
 
 ---
 
-# TabFlow Privacy Policy (English)
+# TabFlow (English)
 
-Last updated: December 4, 2026
+Use the Android tablet next to your PC as a **second screen and control panel**: system status, media controls,
+shortcut and program buttons, and live progress of AI agents such as Claude Code, Codex, and Antigravity.
+Everything stays on your home network; no outside servers are involved.
 
-The TabFlow Chrome extension (the "Extension") tells the TabFlow app running on the same PC which YouTube video is playing, so that the TabFlow tablet can keep playing the same video.
+- **Windows PC program:** [TabFlow-Windows.zip](https://github.com/sungomi/tabflow/releases/latest/download/TabFlow-Windows.zip)
+- **Chrome extension:** search "TabFlow" on the Chrome Web Store (needed to continue YouTube on the tablet).
+- **Privacy policy:** [TabFlow Privacy Policy](./privacy/#tabflow-privacy-policy-english)
 
-## Information the Extension handles
-- The ID of the video playing in a YouTube tab
-- Playback position (seconds), paused state, and playback speed
-- The connection code and port number you enter yourself
-
-## How the information is used
-- The video ID and playback state are sent only to the TabFlow app running on your own PC (address 127.0.0.1). The TabFlow app passes this to your TabFlow tablet on the same network to play the video.
-- The connection code and port number are stored only in the browser's extension storage (chrome.storage.local).
-- The Extension does not send this information to the developer's or any third party's servers. It is never sold and never used for advertising, analytics, or credit decisions.
-- The Extension does not read the content of other websites, your search history, sign-in details, or cookies.
-
-## Retention and deletion
-- The Extension does not store playback information. The TabFlow app keeps only the latest playback state in memory and discards it after a few seconds without updates.
-- Removing the Extension also deletes the stored connection code and port number.
-
-## Contact
-For questions about this policy, use the developer contact listed on TabFlow's Chrome Web Store page.
+Unzip to a folder you can write to (not `Program Files`) and run `TabFlow.exe`. If Windows SmartScreen warns about an
+unknown publisher, choose **More info → Run anyway** (the program is not code-signed).
